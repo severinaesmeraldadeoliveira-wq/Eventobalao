@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Balão Eventos",
+  "description": "Uma plataforma completa para organizar e descobrir festivais de balonismo, gerenciar balões autorizados e conectar entusiastas do céu.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
